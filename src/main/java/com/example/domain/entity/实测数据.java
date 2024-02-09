@@ -12,7 +12,7 @@ import com.baomidou.mybatisplus.annotation.TableName;
  * (实测数据)表实体类
  *
  * @author WANGKANG
- * @since 2024-01-27 14:33:20
+ * @since 2024-02-09 10:56:30
  */
 @SuppressWarnings("serial")
 @Data
@@ -25,17 +25,23 @@ public class 实测数据  {
     private Integer id;
 
 
-    private Double time;
+    private Double 时间;
 
-    private Double gasinlettemp;
+    private Double 烟气入口温度;
 
-    private Double priairinlettemp;
+    private Double 一次风入口温度;
 
-    private Double secairinlettemp;
+    private Double 二次风入口温度;
 
-    private Double gasinletflowrate;
+    private Double 烟气入口流量;
 
-    private Double priairinletflowrate;
+    private Double 一次风入口流量;
 
-    private Double secairinletflowrate;
+    private Double 二次风入口流量;
+
+    private Double 烟气出口温度;
+
+    private Double 一次风出口温度;
+
+    private Double 二次风出口温度;
 }

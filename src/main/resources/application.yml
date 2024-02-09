@@ -6,7 +6,7 @@ file:
 
 spring:
   datasource:
-    url: jdbc:sqlite:DataTestNew.db
+    url: jdbc:sqlite:DataTestNew20240203.db
     driver-class-name: org.sqlite.JDBC
 
 mybatis-plus:

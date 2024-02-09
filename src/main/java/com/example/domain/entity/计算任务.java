@@ -12,7 +12,7 @@ import com.baomidou.mybatisplus.annotation.TableName;
  * (计算任务)表实体类
  *
  * @author WANGKANG
- * @since 2024-01-27 14:33:20
+ * @since 2024-02-09 10:58:59
  */
 @SuppressWarnings("serial")
 @Data
@@ -40,4 +40,16 @@ public class 计算任务  {
     private Double 计算精度;
 
     private Double 当地海拔;
+
+    private Double 热冷段积灰比例;
+
+    private Double 积灰计算步长;
+
+    private Integer 积灰计算步数;
+
+    private Double 积灰密度;
+
+    private Double 积灰导热系数;
+
+    private Double 积灰比热容;
 }
