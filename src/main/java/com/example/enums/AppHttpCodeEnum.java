@@ -12,7 +12,6 @@ public enum AppHttpCodeEnum {
     EMAIL_EXIST(503, "邮箱已存在"),
     REQUIRE_USERNAME(504, "必需填写用户名"),
     LOGIN_ERROR(505, "用户名或密码错误"),
-    CONTENT_NOT_NULL(506, "评论内容不能为空"),
     FILE_TYPE_ERROR(507, "文件类型错误，请上传png,jpg,jpeg,gif,bmp格式图片"),
     USERNAME_NOT_NULL(508, "用户名不能为空"),
     NICKNAME_NOT_NULL(509, "昵称不能为空"),
@@ -21,7 +20,7 @@ public enum AppHttpCodeEnum {
     NICKNAME_EXIST(512, "昵称已经存在"),
     TAG_NAME_NULL(513, "标签名称不能为空"),
     HAS_CHILDREN(514, "存在子菜单不允许删除"),
-    DELETE_CURRENT_USER(515, "不删除当前用户");
+    LOGIN_SUCCESS(200, "登录成功");
     int code;
     String msg;
 
