@@ -1,0 +1,11 @@
+FROM java:8
+
+# 将demo-0.0.1-SNAPSHOT.jar 复制 到容器中并重命名为 app.jar
+COPY demo-0.0.1-SNAPSHOT.jar app.jar
+COPY ./db/DataTestNew20240203.db ./db/DataTestNew20240203.db
+
+CMD ["--server.port=4568"]
+
+EXPOSE 4568
+
+ENTRYPOINT ["java","-jar","app.jar"]

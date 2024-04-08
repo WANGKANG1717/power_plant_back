@@ -1,12 +1,12 @@
 server:
-  port: 8998
+  port: 4568
 
 file:
   ip: 101.35.169.211
 
 spring:
   datasource:
-    url: jdbc:sqlite:DataTestNew20240203.db
+    url: jdbc:sqlite:./db/DataTestNew20240321.db
     driver-class-name: org.sqlite.JDBC
 
 mybatis-plus:
