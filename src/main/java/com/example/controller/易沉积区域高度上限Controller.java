@@ -21,7 +21,7 @@ import java.util.List;
  * @since 2024-04-08 11:04:22
  */
 @RestController
-@RequestMapping("yccqygdsx")
+@RequestMapping("yichenjiquyugaodushangxian")
 public class 易沉积区域高度上限Controller {
     @Autowired
     private 易沉积区域高度上限Service 易沉积区域高度上限Service;
