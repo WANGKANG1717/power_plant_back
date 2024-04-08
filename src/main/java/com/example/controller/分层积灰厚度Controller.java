@@ -28,7 +28,7 @@ public class 分层积灰厚度Controller {
     @GetMapping
     public ResponseResult getData() {
         LambdaQueryWrapper<分层积灰厚度> wrapper = new LambdaQueryWrapper<分层积灰厚度>().orderByDesc(分层积灰厚度::getId)
-                .last("LIMIT 30");
+                .last("LIMIT 15");
         BaseMapper<分层积灰厚度> baseMapper = 分层积灰厚度Service.getBaseMapper();
         List<分层积灰厚度> list = baseMapper.selectList(wrapper);
         Collections.reverse(list);
